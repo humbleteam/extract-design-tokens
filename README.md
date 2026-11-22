@@ -209,6 +209,9 @@ Both themes come back. A theme is a condition the source declares - a `prefers-c
 **What happens if a value cannot be confirmed?**
 It is marked not extracted rather than estimated, and the marker tells you exactly what to supply to complete the set. It survives in both outputs: a comment in the CSS block, and a group with a `$description` and no tokens in the JSON. The group is never left out - an absent `motion` key would say the design has no motion, which is a different claim from "we could not read it".
 
+**Does it extract font weights, line heights or letter spacing?**
+Not yet. The typography group carries font families and a font-size scale, and nothing else. That is also why the JSON has no `typography` composite: the format defines it as exactly five sub-values, and emitting one from a family and a size would mean inventing a weight, a letter spacing and a line height. A screenshot could not supply them honestly anyway - a weight read off stroke thickness is a guess, and a line height measured in pixels is an estimate. The `typography` key in the output is a group that holds the tokens, not a token type.
+
 ## Related skills
 
 Part of a 10-skill open-source kit for design teams by Humbleteam.

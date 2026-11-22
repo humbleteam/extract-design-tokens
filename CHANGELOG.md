@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.15.0] - 2026-11-22
+
+- New FAQ answer on font weights, line heights and letter spacing: not captured, which is why no `typography` composite is emitted and why the `typography` key is a group rather than a token type. It restates the 1.14.0 Step 6 rule for readers who start at the FAQ; no token or rule changed.
+
 ## [1.14.0] - 2026-11-09
 
 - The `typography` question left open on 11-04 is settled, and the answer is that the composite stays out rather than that it was missing. Section 9.8 of 2025.10 defines `typography` as an object of exactly five sub-values - `fontFamily`, `fontSize`, `fontWeight`, `letterSpacing`, `lineHeight` - and Step 1 captures the first two. A composite emitted from a family and a size would have to invent a weight, a letter spacing and a line height, which is Step 4 arriving on type.
