@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.16.0] - 2026-11-27
+
+- New edge case for a translucent color read off a screenshot: the visible pixel is a blend that cannot be split into color and alpha, so the token carries the blended value, says so in `$description`, and the footer asks for the CSS. No alpha is guessed.
+
 ## [1.15.0] - 2026-11-22
 
 - New FAQ answer on font weights, line heights and letter spacing: not captured, which is why no `typography` composite is emitted and why the `typography` key is a group rather than a token type. It restates the 1.14.0 Step 6 rule for readers who start at the FAQ; no token or rule changed.
