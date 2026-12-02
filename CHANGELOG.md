@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.17.0] - 2026-12-02
+
+- New Do-not item for a translucent color read off a screenshot: no guessed alpha, and the blended pixel is never presented as the authored color. It carries the 1.16.0 edge case into the Do-not list, the scan list a reviewer checks an output against; no rule changed.
+
 ## [1.16.0] - 2026-11-27
 
 - New edge case for a translucent color read off a screenshot: the visible pixel is a blend that cannot be split into color and alpha, so the token carries the blended value, says so in `$description`, and the footer asks for the CSS. No alpha is guessed.
