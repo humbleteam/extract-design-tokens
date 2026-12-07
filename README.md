@@ -163,6 +163,22 @@ The JSON above is shaped to [version 2025.10](https://www.designtokens.org/TR/20
 Source: palette, typography, spacing, radii, and shadows from https://northwind-analytics.example (computed styles; type scale authored in rem, root font size 16px, --text-xl fluid); motion not extracted - no transitions or hover states were visible in the fetched CSS.
 ```
 
+A screenshot changes one thing about a color it reads through a translucent layer. Say the same homepage arrives as an image with a frosted sticky header over a light section: the header pixels are a blend of the header's color and whatever sits behind it, and one blended pixel cannot be split back into a color and an alpha. So the token carries the blend, opaque, and says what it is:
+
+```json
+"header-surface": {
+  "$value": { "colorSpace": "srgb", "components": [0.9333, 0.9451, 0.9647], "hex": "#EEF1F6" },
+  "$type": "color",
+  "$description": "blended value read through a translucent header on a screenshot - not the authored color"
+}
+```
+
+```
+Source: palette, typography, spacing and radii read visually from a screenshot of https://northwind-analytics.example; header-surface is a blend seen through a translucent layer - send the header's CSS to recover its real color and alpha.
+```
+
+No `alpha` appears, because none was measured. Guessing one, say `rgba(255, 255, 255, 0.8)` over a light grey, would make the token look authored and be wrong over every other background the header scrolls across.
+
 ## How it works
 
 - **Fixed capture order.** Palette, typography, spacing, radii, shadows, motion, every run, so nothing gets skipped by accident.

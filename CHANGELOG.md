@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.18.0] - 2026-12-07
+
+- New worked example in the README's Example output for a translucent color read off a screenshot: a frosted header token carrying the blended value opaque, its `$description` saying so, no `alpha`, and the source footer asking for the header's CSS. It shows the 1.16.0 edge case and the 1.17.0 Do-not item in an output; no rule changed.
+
 ## [1.17.0] - 2026-12-02
 
 - New Do-not item for a translucent color read off a screenshot: no guessed alpha, and the blended pixel is never presented as the authored color. It carries the 1.16.0 edge case into the Do-not list, the scan list a reviewer checks an output against; no rule changed.
