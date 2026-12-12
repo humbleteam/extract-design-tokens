@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.19.0] - 2026-12-12
+
+- New FAQ answer on px versus rem: tokens keep the unit the source authored, `rem` stays `rem` and authored pixels stay pixels, a `clamp()` is one expression in CSS and a floor plus a ceiling in JSON, the footer names the root font size, and lengths read off a screenshot are pixel estimates. It restates Step 8 for readers who start at the FAQ; no rule changed.
+
 ## [1.18.0] - 2026-12-07
 
 - New worked example in the README's Example output for a translucent color read off a screenshot: a frosted header token carrying the blended value opaque, its `$description` saying so, no `alpha`, and the source footer asking for the header's CSS. It shows the 1.16.0 edge case and the 1.17.0 Do-not item in an output; no rule changed.
