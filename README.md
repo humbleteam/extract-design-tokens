@@ -160,7 +160,7 @@ The `color` tokens show the third shape in the set. 2025.10 defers the color typ
 The JSON above is shaped to [version 2025.10](https://www.designtokens.org/TR/2025.10/format/) of the format throughout.
 
 ```
-Source: palette, typography, spacing, radii, and shadows from https://northwind-analytics.example (computed styles; type scale authored in rem, root font size 16px, --text-xl fluid); motion not extracted - no transitions or hover states were visible in the fetched CSS.
+Source: palette, typography, spacing, radii, and shadows from https://northwind-analytics.example (computed styles; type scale authored in rem, root font size 16px, --text-xl fluid); motion not extracted - the fetched CSS gives the accent a hover color but declares no transition or animation.
 ```
 
 A screenshot changes one thing about a color it reads through a translucent layer. Say the same homepage arrives as an image with a frosted sticky header over a light section: the header pixels are a blend of the header's color and whatever sits behind it, and one blended pixel cannot be split back into a color and an alpha. So the token carries the blend, opaque, and says what it is:

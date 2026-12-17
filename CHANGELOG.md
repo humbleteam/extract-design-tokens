@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.20.0] - 2026-12-17
+
+- New edge case for state colors (hover, pressed, focus). Step 2 names `--accent-hover`, and nothing said where one comes from: a state color is in the source only where a `:hover`, `:active` or `:focus-visible` rule or a capture of that state shows it, so a resting-state screenshot yields none, the token is left out with a footer line, and darkening the accent to make one is Step 3's derived color under a state name.
+- The README worked example contradicted itself on this: its palette carries `--accent-hover: #3A63E0` read from the fetched CSS, and its footer said no hover states were visible there. The cause was Step 1, which listed hover states as a motion signal; a hover color with no transition changes in one frame and is a palette token. Step 1 now names a transition or animation as the signal, and the footer says what the CSS actually showed: a hover color and no transition. No token changed.
+
 ## [1.19.0] - 2026-12-12
 
 - New FAQ answer on px versus rem: tokens keep the unit the source authored, `rem` stays `rem` and authored pixels stay pixels, a `clamp()` is one expression in CSS and a floor plus a ceiling in JSON, the footer names the root font size, and lengths read off a screenshot are pixel estimates. It restates Step 8 for readers who start at the FAQ; no rule changed.
